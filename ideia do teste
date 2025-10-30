@@ -1,0 +1,11 @@
+IDEIA DO TESTE EM PHP
+
+Temos um Notificador que precisa de um Mensageiro 
+para “enviar” mensagens.
+
+
+No teste, não vamos usar um mensageiro de verdade 
+(que mandaria e-mail/whatsapp etc.).
+Em vez disso, criamos um mock (um “dublê” que finge 
+ser o mensageiro) só para verificar se o Notificador 
+chamou o método certo, com os dados certos.
